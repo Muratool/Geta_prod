@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Geta</title>
+
+		<link rel="stylesheet" href="styles/reset.css" />
+		<link rel="stylesheet" href="styles/main.css" />
+	</head>
+	<body>
+		<header class="header">
+			<div class="header_wrapper">
+				<div class="container">
+					<div class="header_row">
+						<div class="header_logo">
+							<img
+								src="./public/logos/header/header.png"
+								alt="Логотип"
+								height="50"
+							/>
+						</div>
+
+						<nav>
+							<ul class="header_menu">
+								<li class="header_menu__item">
+									<a href="./index.html">Главная</a>
+								</li>
+								<!-- <li class="header_menu__item"><a href="#about-us">О нас</a></li> -->
+								<li class="header_menu__item">
+									<a href="./index.html#schedule">Расписание</a>
+								</li>
+								<!-- <li class="header_menu__item">
+									<a href="#employees">Сотрудники</a>
+								</li> -->
+								<li class="header_menu__item">
+									<a href="#employees"
+										>Сведения об образовательной организации</a
+									>
+								</li>
+							</ul>
+						</nav>
+
+						<div class="header_contacts">
+							<div class="header_contacts__address">
+								г.Нальчик <br />ул.Осетинская д.144/2
+							</div>
+							<div class="header_contacts__number">
+								<a href="#">+7(928)081-66-11</a>
+							</div>
+						</div>
+					</div>
+
+					<div class="mobile_header">
+						<div class="mobile_header__visible">
+							<div class="burger" id="burger-toggle">
+								<svg
+									xmlns="http://www.w3.org/2000/svg"
+									width="24"
+									height="24"
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="2"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								>
+									<line x1="3" y1="12" x2="21" y2="12"></line>
+									<line x1="3" y1="6" x2="21" y2="6"></line>
+									<line x1="3" y1="18" x2="21" y2="18"></line>
+								</svg>
+							</div>
+							<div class="header_logo">
+								<img
+									src="./public/logos/header/header.png"
+									alt="Логотип"
+									height="50"
+								/>
+							</div>
+						</div>
+
+						<div class="mobile_header__toggle" id="mobile-menu">
+							<nav>
+								<ul>
+									<li><a href="./index.html">Главная</a></li>
+									<li><a href="./index.html#schedule">О нас</a></li>
+									<li>
+										<a href="#">Сведения об образовательной организации</a>
+									</li>
+								</ul>
+							</nav>
+							<div class="mobile_header__contact">
+								<a href="tel:+79280816601">+7 (928) 081-66-01</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<main>
+			<section class="companyInfo">
+				<div class="container">
+					<h1 class="companyInfo__title">
+						Сведения об образовательной организации
+					</h1>
+					<div class="companyInfo__main">
+						<!-- НА МОБИЛКУ -->
+						<!-- Кнопка-стрелочка ВНУТРИ блока, в верхнем левом углу -->
+						<button class="mobile-nav-toggle" id="mobile-nav-toggle">
+							<svg
+								xmlns="http://www.w3.org/2000/svg"
+								width="20"
+								height="20"
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="2"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+							>
+								<polyline points="15 18 9 12 15 6"></polyline>
+							</svg>
+						</button>
+						<!-- Ваш оригинальный nav (он будет скрыт на мобильных) -->
+						<nav class="companyInfo__sidebar_nav" id="sidebar-nav">
+							<ul class="companyInfo__sidebar">
+								<li>
+									<a class="companyInfo__sidebar_item active" href="#"
+										>Основные сведения</a
+									>
+								</li>
+								<li>
+									<a class="companyInfo__sidebar_item" href="./companyInfoPages/program.html"
+										>Программа</a
+									>
+								</li>
+								<li>
+									<a class="companyInfo__sidebar_item" href="#"
+										>Структура и органы управления</a
+									>
+								</li>
+								<li>
+									<a class="companyInfo__sidebar_item" href="#">Документы</a>
+								</li>
+								<li>
+									<a class="companyInfo__sidebar_item" href="#">Образование</a>
+								</li>
+								<li>
+									<a class="companyInfo__sidebar_item" href="#"
+										>Руководство и состав</a
+									>
+								</li>
+								<li>
+									<a class="companyInfo__sidebar_item" href="#"
+										>Материально-техническое обеспечение</a
+									>
+								</li>
+								<li>
+									<a class="companyInfo__sidebar_item" href="#"
+										>Платные услуги</a
+									>
+								</li>
+								<li>
+									<a class="companyInfo__sidebar_item" href="#"
+										>Финансово-хозяйственная деятельность</a
+									>
+								</li>
+								<li>
+									<a class="companyInfo__sidebar_item" href="#"
+										>Вакантные места</a
+									>
+								</li>
+								<li>
+									<a class="companyInfo__sidebar_item" href="#"
+										>Доступная среда</a
+									>
+								</li>
+								<li>
+									<a class="companyInfo__sidebar_item" href="#"
+										>Международное сотрудничество</a
+									>
+								</li>
+							</ul>
+						</nav>
+
+						<!-- НА КОМП -->
+						<nav>
+							<ul class="desktop_companyInfo__sidebar">
+								<li>
+									<a class="companyInfo__sidebar_item active" href="#"
+										>Основные сведения</a
+									>
+								</li>
+
+								<li>
+									<a class="companyInfo__sidebar_item" href="./companyInfoPages/program.html">Программа</a>
+								</li>
+
+								<li>
+									<a class="companyInfo__sidebar_item" href="#"
+										>Структура и органы управления образовательной
+										организации</a
+									>
+								</li>
+								<li>
+									<a class="companyInfo__sidebar_item" href="#">Документы</a>
+								</li>
+								<li>
+									<a class="companyInfo__sidebar_item" href="#">Образование</a>
+								</li>
+								<li>
+									<a class="companyInfo__sidebar_item" href="#"
+										>Руководство. Педагогический (научно-педагогический
+										состав)</a
+									>
+								</li>
+								<li>
+									<a class="companyInfo__sidebar_item" href="#"
+										>Материально-техническое обеспечение и оснащенность
+										образовательного процесса</a
+									>
+								</li>
+								<li>
+									<a class="companyInfo__sidebar_item" href="#"
+										>Платные образовательные услуги</a
+									>
+								</li>
+								<li>
+									<a class="companyInfo__sidebar_item" href="#"
+										>Финансово-хозяйственная деятельность</a
+									>
+								</li>
+								<li>
+									<a class="companyInfo__sidebar_item" href="#"
+										>Вакантные места для приема (перевода) обучающихся</a
+									>
+								</li>
+								<li>
+									<a class="companyInfo__sidebar_item" href="#"
+										>Доступная среда</a
+									>
+								</li>
+								<li>
+									<a class="companyInfo__sidebar_item" href="#"
+										>Международное сотрудничество</a
+									>
+								</li>
+							</ul>
+						</nav>
+
+						<div class="companyInfo__text">
+							<h1 class="companyInfo__text_title">
+								Об образовательной организации
+							</h1>
+
+							<div class="companyInfo__text_main">
+								<div>
+									<h2>Полное наименование организации:</h2>
+									<p>Центр интеллектуального развития “GETA”</p>
+								</div>
+
+								<div>
+									<h2>Краткое наименование организации:</h2>
+									<p>ЦИР “GETA”</p>
+								</div>
+
+								<div>
+									<h2>Тип образовательной организации:</h2>
+									<p>Центр дополнительного образования детей и взрослых</p>
+								</div>
+
+								<div>
+									<h2>Дата создания организации:</h2>
+									<p>4 февраля 2025г.</p>
+								</div>
+							</div>
+
+							<h1 class="companyInfo__text_title">Учредители организации</h1>
+
+							<div class="companyInfo__text_main">
+								<div>
+									<h2>Информация об учредителе:</h2>
+									<p>индивидуальный предприниматель Гетаова Залина Хамидовна</p>
+								</div>
+							</div>
+
+							<h1 class="companyInfo__text_title">
+								Место нахождения образовательной организации
+							</h1>
+
+							<div class="companyInfo__text_main">
+								<div>
+									<h2>Адрес:</h2>
+									<p>⁠⁠г. Нальчик, ул. Осетинская 144/2</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer>
+			<div class="container">
+				<div class="footer-row">
+					<div class="footer__contacts">
+						<div>
+							<img src="./public/logos/footer/line-md_phone.svg" alt="" /><span
+								>+7(928)081-66-11</span
+							>
+						</div>
+						<div>
+							<img
+								src="./public/logos/footer/icon-park-outline_people.svg"
+								alt=""
+							/><span
+								>Учредитель образовательной организации: Гетаова Залина
+								Хамидовна</span
+							>
+						</div>
+						<div>
+							<img
+								src="./public/logos/footer/material-symbols_mail-outline.svg"
+								alt=""
+							/><span>E-mail: winwar2night@gmail.ru</span>
+						</div>
+					</div>
+
+					<div class="footer__maps">
+						<iframe
+							src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2894.5205076287466!2d43.6105928762113!3d43.491476071110235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x405a06dcd08b5479%3A0x2492181830855ef4!2z0YPQuy4g0J7RgdC10YLQuNC90YHQutCw0Y8sIDE0NCwg0J3QsNC70YzRh9C40LosINCa0LDQsdCw0YDQtNC40L3Qvi3QkdCw0LvQutCw0YDRgdC60LDRjyDQoNC10YHQvy4sIDM2MDAyMg!5e0!3m2!1sru!2sru!4v1754990782889!5m2!1sru!2sru"
+							width="200"
+							height="200"
+							style="border: 0"
+							allowfullscreen=""
+							loading="lazy"
+							referrerpolicy="no-referrer-when-downgrade"
+						></iframe>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<script>
+			document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+				anchor.addEventListener('click', function (e) {
+					e.preventDefault()
+					document.querySelector(this.getAttribute('href')).scrollIntoView({
+						behavior: 'smooth',
+					})
+				})
+			})
+		</script>
+
+		<script>
+			document.addEventListener('DOMContentLoaded', function () {
+				const burger = document.getElementById('burger-toggle')
+				const menu = document.getElementById('mobile-menu')
+				const body = document.body
+
+				burger.addEventListener('click', function () {
+					menu.classList.toggle('active')
+
+					// Блокируем скролл при открытом меню
+					if (menu.classList.contains('active')) {
+						body.classList.add('no-scroll')
+					} else {
+						body.classList.remove('no-scroll')
+					}
+				})
+
+				// Закрытие меню при клике на ссылку
+				menu.querySelectorAll('a').forEach(link => {
+					link.addEventListener('click', () => {
+						menu.classList.remove('active')
+						body.classList.remove('no-scroll')
+					})
+				})
+			})
+		</script>
+
+		<script>
+			document.addEventListener('DOMContentLoaded', function () {
+				const toggleBtn = document.getElementById('mobile-nav-toggle')
+				const sidebar = document.getElementById('sidebar-nav')
+				const body = document.body
+
+				toggleBtn.addEventListener('click', function () {
+					sidebar.classList.toggle('open')
+
+					// Блокируем скролл страницы
+					if (sidebar.classList.contains('open')) {
+						body.classList.add('no-scroll')
+					} else {
+						body.classList.remove('no-scroll')
+					}
+				})
+
+				// Закрытие при клике на ссылку
+				sidebar.querySelectorAll('a').forEach(link => {
+					link.addEventListener('click', () => {
+						sidebar.classList.remove('open')
+						body.classList.remove('no-scroll')
+					})
+				})
+
+				// Закрытие при клике вне меню (опционально)
+				document.addEventListener('click', function (e) {
+					if (!sidebar.contains(e.target) && !toggleBtn.contains(e.target)) {
+						sidebar.classList.remove('open')
+						body.classList.remove('no-scroll')
+					}
+				})
+			})
+		</script>
+	</body>
+</html>

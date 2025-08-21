@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Geta</title>
+
+		<link rel="stylesheet" href="styles/reset.css" />
+		<link rel="stylesheet" href="styles/main.css" />
+	</head>
+	<body>
+		<header>
+			<div class="header_wrapper">
+				<div class="container">
+					<div class="header_row">
+						<div class="header_logo">
+							<img src="./public/logos/header/header.png" alt="Логотип" height='50' />
+						</div>
+
+						<nav>
+							<ul class="header_menu">
+								<li class="header_menu__item"><a href="#">Главная</a></li>
+								<!-- <li class="header_menu__item"><a href="#about-us">О нас</a></li> -->
+								<li class="header_menu__item">
+									<a href="#schedule">Расписание</a>
+								</li>
+								<!-- <li class="header_menu__item">
+									<a href="#employees">Сотрудники</a>
+								</li> -->
+								<li class="header_menu__item">
+									<a href="./company_info.html"
+										>Сведения об образовательной организации</a
+									>
+								</li>
+							</ul>
+						</nav>
+
+						<div class="header_contacts">
+							<div class="header_contacts__address">
+								г.Нальчик <br />ул.Осетинская д.144/2
+							</div>
+							<div class="header_contacts__number">
+								<a href="#">+7(928)081-66-11</a>
+							</div>
+						</div>
+					</div>
+
+					<div class="mobile_header">
+						<div class="mobile_header__visible">
+							<div class="burger" id="burger-toggle">
+								<svg
+									xmlns="http://www.w3.org/2000/svg"
+									width="24"
+									height="24"
+									viewBox="0 0 24 24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="2"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								>
+									<line x1="3" y1="12" x2="21" y2="12"></line>
+									<line x1="3" y1="6" x2="21" y2="6"></line>
+									<line x1="3" y1="18" x2="21" y2="18"></line>
+								</svg>
+							</div>
+							<div class="header_logo">
+								<img src="./public/logos/header/header.png" alt="Логотип" />
+							</div>
+						</div>
+
+						<div class="mobile_header__toggle" id="mobile-menu">
+							<nav>
+								<ul>
+									<li><a href="#">Главная</a></li>
+									<li><a href="#schedule">О нас</a></li>
+									<li><a href="./company_info.html">Сведения об образовательной организации</a></li>
+								</ul>
+							</nav>
+							<div class="mobile_header__contact">
+								<a href="tel:+79280816601">+7 (928) 081-66-01</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<main>
+			<section class="main">
+				<div class="container">
+					<div class="main_row">
+						<div class="main_textarea">
+							<h1 class="main_textarea__title">
+								ГЕТА - <br />
+								ЦЕНТР ИНТЕЛЛЕКТУАЛЬНОГО РАЗВИТИЯ
+							</h1>
+							<a href="#" class="main_textarea__btn">пробное занятие</a>
+						</div>
+						<div class="main_imagearea">
+							<img
+								class="main_imagearea__image"
+								src="./public/images/main_girl.svg"
+								alt="Девочка"
+								height="300"
+							/>
+							<div class="main_imagearea__info imagearea_info__1">
+								<span class="imagearea_info__logo"
+									><img
+										src="./public/logos/Geta_main_1.png"
+										alt=""
+										height="45"
+										width="45"
+								/></span>
+								<h2 class="imagearea_info__text">
+									удобный <br />
+									график
+								</h2>
+							</div>
+							<div class="main_imagearea__info imagearea_info__2">
+								<span class="imagearea_info__logo"
+									><img src="./public/logos/Geta_main_2.png" alt=""
+								/></span>
+								<h2 class="imagearea_info__text">
+									более 20 <br />
+									специалистов
+								</h2>
+							</div>
+							<div class="main_imagearea__info imagearea_info__3">
+								<span class="imagearea_info__logo"
+									><img src="./public/logos/Geta_main_3.png" alt=""
+								/></span>
+								<h2 class="imagearea_info__text">
+									разносторонние <br />
+									группы
+								</h2>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="about-us" class="about-us">
+				<div class="container">
+					<div class="about-us__container">
+						<h1 class="about-us_container__title">ГЕТА - это:</h1>
+						<div class="about-us_container__raw">
+							<div class="container_raw__element inside">
+								<div class="container_raw__element">
+									<img
+										src="./public/logos/About_us_1.svg"
+										height="67"
+										width="67"
+										alt="logo"
+									/>
+									<p>
+										современная и вдохновляющая образовательная площадка, где
+										созданы все условия для всестороннего развития детей и
+										взрослых
+									</p>
+								</div>
+
+								<div class="container_raw__element">
+									<img
+										src="./public/logos/About_us_2.svg"
+										height="67"
+										width="67"
+										alt="logo"
+									/>
+									<p>
+										помощник для каждого взрослого и ребенка в раскрытии
+										потенциала, умственных, духовных качеств и укреплении основ
+										длиной гармонии
+									</p>
+								</div>
+							</div>
+
+							<div class="container_raw__element inside">
+								<div class="container_raw__element">
+									<img
+										src="./public/logos/About_us_3.svg"
+										height="77"
+										width="77"
+										alt="logo"
+									/>
+									<p>
+										преподавательский состав профессионалов, обладающих
+										глубокими знаниями и практическим опытом
+									</p>
+								</div>
+
+								<div class="container_raw__element">
+									<img
+										src="./public/logos/About_us_4.svg"
+										height="67"
+										width="67"
+										alt="logo"
+									/>
+									<p>
+										проверенные методики, направленные на комплексное развитие
+										личности, что позволяет успешно развиваться в в разных
+										сферах
+									</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="schedule" class="schedule">
+				<div class="container">
+					<div class="schedule__title">
+						<div class="schedule__title_name">Расписание занятий</div>
+						<nav>
+							<ul class="schedule__title_menu">
+								<li>все</li>
+							</ul>
+						</nav>
+					</div>
+
+					<div class="schedule__cards">
+						<div class="schedule__cards_card">
+							<div>
+								<img
+									src="./public/images/schedule/3.jpg"
+									alt=""
+									class="cards__card_img"
+								/>
+								<h1 class="cards__card_title">Подготовка детей к школе</h1>
+								<div class="cards__card_text">
+									<p>Возраст: от 3 до 7 лет</p>
+									<p>График занятий: по записи</p>
+									<p>Стоимость: от 3000 руб.</p>
+								</div>
+							</div>
+							<div>
+								<a class="cards__card_btn"> подробнее </a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer>
+			<div class="container">
+				<div class="footer-row">
+					<div class="footer__contacts">
+						<div>
+							<img src="./public/logos/footer/line-md_phone.svg" alt="" /><span
+								>+7(928)081-66-11</span
+							>
+						</div>
+						<div>
+							<img
+								src="./public/logos/footer/icon-park-outline_people.svg"
+								alt=""
+							/><span
+								>Учредитель образовательной организации: Гетаова Залина
+								Хамидовна</span
+							>
+						</div>
+						<div>
+							<img
+								src="./public/logos/footer/material-symbols_mail-outline.svg"
+								alt=""
+							/><span>E-mail: winwar2night@gmail.ru</span>
+						</div>
+					</div>
+
+					<div class="footer__maps">
+						<iframe
+							src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2894.5205076287466!2d43.6105928762113!3d43.491476071110235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x405a06dcd08b5479%3A0x2492181830855ef4!2z0YPQuy4g0J7RgdC10YLQuNC90YHQutCw0Y8sIDE0NCwg0J3QsNC70YzRh9C40LosINCa0LDQsdCw0YDQtNC40L3Qvi3QkdCw0LvQutCw0YDRgdC60LDRjyDQoNC10YHQvy4sIDM2MDAyMg!5e0!3m2!1sru!2sru!4v1754990782889!5m2!1sru!2sru"
+							width="200"
+							height="200"
+							style="border: 0"
+							allowfullscreen=""
+							loading="lazy"
+							referrerpolicy="no-referrer-when-downgrade"
+						></iframe>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<script>
+			document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+				anchor.addEventListener('click', function (e) {
+					e.preventDefault()
+					document.querySelector(this.getAttribute('href')).scrollIntoView({
+						behavior: 'smooth',
+					})
+				})
+			})
+		</script>
+
+		<script>
+			document.addEventListener('DOMContentLoaded', function () {
+				const burger = document.getElementById('burger-toggle')
+				const menu = document.getElementById('mobile-menu')
+				const body = document.body
+
+				burger.addEventListener('click', function () {
+					menu.classList.toggle('active')
+
+					// Блокируем скролл при открытом меню
+					if (menu.classList.contains('active')) {
+						body.classList.add('no-scroll')
+					} else {
+						body.classList.remove('no-scroll')
+					}
+				})
+
+				// Закрытие меню при клике на ссылку
+				menu.querySelectorAll('a').forEach(link => {
+					link.addEventListener('click', () => {
+						menu.classList.remove('active')
+						body.classList.remove('no-scroll')
+					})
+				})
+			})
+		</script>
+	</body>
+</html>
