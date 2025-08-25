@@ -505,6 +505,25 @@ p {
 	padding: 20px 40px 20px 20px;
 }
 
+.icon-column-stuff{
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 150px;
+}
+
+.icon-column-stuff:hover{
+  padding: 9px;
+  border: gray solid 1px;
+  border-radius: 10px;
+}
+
+#icon-column-stuff__description{
+  padding-left: 7px;
+  margin-top: 5px;
+  color: #000000;
+}
+
 /* МОБИЛЬНЫЙ ХЕДЕР */
 .mobile_header {
 	/* position: relative; */
